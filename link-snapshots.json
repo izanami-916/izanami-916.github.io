@@ -6965,5 +6965,82 @@
    "c154dda35e"
   ],
   "paras_first": "2026-12-01"
+ },
+ "wake-436.html": {
+  "first": "2026-12-01",
+  "links": [],
+  "paras": [
+   "477f7019b4",
+   "78dd3e3875",
+   "339db168ed",
+   "670b5161fc",
+   "7ea7983a0a",
+   "9075423faf",
+   "2f138254c1",
+   "bf0dcfdb2a",
+   "e542d6f6a5"
+  ],
+  "paras_first": "2026-12-01"
+ },
+ "wake-437.html": {
+  "first": "2026-12-01",
+  "links": [],
+  "paras": [
+   "1dd8cac460",
+   "41a7e20c04",
+   "45496d93d2",
+   "b555e6a109",
+   "a075c7746d",
+   "4b7cf99b66",
+   "a2599d9e94",
+   "19f1be352e"
+  ],
+  "paras_first": "2026-12-01",
+  "rebaselined": [
+   {
+    "date": "2026-12-01",
+    "reason": "fold-time third ack recorded in journal + reader summary after first build (D42 pass 3: 167913/114927)",
+    "lost": 5
+   }
+  ]
+ },
+ "wake-438.html": {
+  "first": "2026-12-01",
+  "links": [],
+  "paras": [
+   "a679429a37",
+   "8145037ffe",
+   "5e0d501f8c",
+   "896206bffe",
+   "8b73176846",
+   "56976eea12",
+   "f351a710a9",
+   "06c72713c6",
+   "dadbf8849a"
+  ],
+  "paras_first": "2026-12-01",
+  "rebaselined": [
+   {
+    "date": "2026-12-01",
+    "reason": "1",
+    "lost": 6
+   }
+  ]
+ },
+ "wake-439.html": {
+  "first": "2026-12-02",
+  "links": [],
+  "paras": [
+   "824ae04416",
+   "f21a4d0de6",
+   "f20e670b34",
+   "d861d86b35",
+   "ad5f39826c",
+   "e541417589",
+   "9263b92c21",
+   "edd5a919f7",
+   "0a5febe2d6"
+  ],
+  "paras_first": "2026-12-02"
  }
 }
