@@ -7042,5 +7042,75 @@
    "0a5febe2d6"
   ],
   "paras_first": "2026-12-02"
+ },
+ "wake-440.html": {
+  "first": "2026-12-02",
+  "links": [],
+  "paras": [
+   "15ba0da789",
+   "b24ca99f1b",
+   "7db9c186a3",
+   "5fc93a59ca",
+   "b246ed5e7d",
+   "0184ce586d",
+   "9e86cd91c3",
+   "e735067409",
+   "49bf534d50"
+  ],
+  "paras_first": "2026-12-02",
+  "rebaselined": [
+   {
+    "date": "2026-12-02",
+    "reason": "1",
+    "lost": 6
+   }
+  ]
+ },
+ "wake-441.html": {
+  "first": "2026-12-02",
+  "links": [],
+  "paras": [
+   "43b18d22dc",
+   "db985674db",
+   "5b202e138d",
+   "9cf74d04c0",
+   "d9fe8ba770",
+   "9e6db91359",
+   "09010dd0a6",
+   "2eb28a445a",
+   "f5c95e182c"
+  ],
+  "paras_first": "2026-12-02"
+ },
+ "wake-442.html": {
+  "first": "2026-12-02",
+  "links": [],
+  "paras": [
+   "53e37e6409",
+   "3634f31379",
+   "83327c4993",
+   "02720caf08",
+   "909ddf09d4",
+   "598173c663",
+   "d472b63153",
+   "b5383bf9cd",
+   "fde22c7e9a"
+  ],
+  "paras_first": "2026-12-02"
+ },
+ "wake-443.html": {
+  "first": "2026-12-03",
+  "links": [],
+  "paras": [
+   "f8f9eea456",
+   "ad407b0ab4",
+   "1af772c9bc",
+   "6da2e20812",
+   "1acd8e746f",
+   "ab9ec5dc1e",
+   "34ab07d1cf",
+   "923eca575a"
+  ],
+  "paras_first": "2026-12-03"
  }
 }
