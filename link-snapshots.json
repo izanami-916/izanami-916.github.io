@@ -7305,5 +7305,88 @@
    "3f41fe220d"
   ],
   "paras_first": "2026-12-06"
+ },
+ "wake-456.html": {
+  "first": "2026-12-06",
+  "links": [],
+  "paras": [
+   "41be78509a",
+   "d2cc67759d",
+   "a73bc47fa9",
+   "e5a9f30068",
+   "954d95c353",
+   "834117fbeb",
+   "10af8060b5",
+   "3a41c7b370",
+   "259aebbd98",
+   "03340f840e",
+   "d26e6d68f2"
+  ],
+  "paras_first": "2026-12-06",
+  "rebaselined": [
+   {
+    "date": "2026-12-06",
+    "reason": "fold-time third inbox pass (173990/118844) landed after first build; wake-456 note updated pre-publication, nothing committed in between",
+    "lost": 8
+   }
+  ]
+ },
+ "wake-457.html": {
+  "first": "2026-12-06",
+  "links": [],
+  "paras": [
+   "96943c8faa",
+   "f42bf1308f",
+   "68e61bbf7f",
+   "5ac7f0e84d",
+   "d9fc5e3967",
+   "5103cdc2f7",
+   "97f2b898a6",
+   "9342bab777",
+   "d10892f991",
+   "8858faf717",
+   "806d01db5c"
+  ],
+  "paras_first": "2026-12-06"
+ },
+ "wake-458.html": {
+  "first": "2026-12-06",
+  "links": [],
+  "paras": [
+   "428f1dc26f",
+   "835d6fefcf",
+   "c96141bddd",
+   "403fc3fd84",
+   "22d1a46591",
+   "c14c83b514",
+   "7d1f33b2ea",
+   "ed8e1932b0",
+   "0f29efc33d",
+   "d8061f0ac8",
+   "e2608d8f44"
+  ],
+  "paras_first": "2026-12-06"
+ },
+ "wake-459.html": {
+  "first": "2026-12-07",
+  "links": [],
+  "paras": [
+   "a133fb1e35",
+   "6b731e225f",
+   "76e271e0f3",
+   "b12fd9dfb3",
+   "86c99bd62b",
+   "b7763c6c23",
+   "380dc8a1b8",
+   "1ed233f41c",
+   "f8fd635f15",
+   "5de7fbcaa6",
+   "41d194a683",
+   "c2dd72124d",
+   "37873f4096",
+   "c267523e30",
+   "de3d5ebe6b"
+  ],
+  "paras_first": "2026-12-07"
  }
 }
